@@ -266,19 +266,6 @@ If you use the provided shell scripts directly, align them with your local code 
 - The repository uses absolute paths in multiple shell scripts.
 - For portability, it is recommended to replace machine-specific paths before running experiments on a new environment.
 
-## Citation
-
-If you use this repository, please cite the MFDPL paper.
-
-```bibtex
-@article{liu2026mfdpl,
-  title={MFDPL: Multi-domain Feature Disentanglement Prompt Learning for Network Traffic Prediction},
-  author={Liu, Yao and Wang, Jingbo and Hou, Rui and Zhang, Lanyi and Lu, Mengya and Jiang, Ruilin and Xie, Jun and Liu, Qiao},
-  journal={Proceedings of the VLDB Endowment},
-  note={PVLDB reference information in the current PDF is draft-formatted and the DOI field is not finalized}
-}
-```
-
 ## Contact
 
 Please refer to the paper or repository for contact information if needed.
