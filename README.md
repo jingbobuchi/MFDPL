@@ -8,8 +8,6 @@ MFDPL is a network traffic prediction framework that disentangles raw traffic si
 
 - Title: `MFDPL: Multi-domain Feature Disentanglement Prompt Learning for Network Traffic Prediction`
 - Project directory: `MFDPL/`
-- Paper file: `VLDB_MFDPL.pdf`
-- Artifact page: `https://github.com/jingbobuchi/MFDPL`
 
 ## Abstract
 
